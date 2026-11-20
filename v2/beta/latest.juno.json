@@ -1,0 +1,28 @@
+{
+  "schema": 2,
+  "product": "juno",
+  "channel": "beta",
+  "version": "0.5.2-rc.1",
+  "publishedAt": "2026-11-20T09:47:27.007Z",
+  "releaseNotes": {
+    "summary": "Juno v0.5.2-rc.1 beta: truthful provider readiness, Connections & tools in Settings, durable Code and Mission state, safer browser lifecycle, and signed schema-2 beta updates.",
+    "url": "https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.2-rc.1",
+    "highlights": [
+      "Provider readiness is verified by a real provider round-trip; local sign-in or cached catalogue is labelled separately.",
+      "Connected apps and MCP servers can be managed from Settings after setup.",
+      "Managed OMP starts on demand; durable Code sessions and Mission outcomes survive restart.",
+      "Quitting with the Browser panel open closes the owned browser daemon and Chrome.",
+      "Signed schema-2 beta updates with Ed25519 verification, SHA-256 checks and a pre-update database snapshot."
+    ],
+    "notes": "Existing v0.5.0/v0.5.1 users need a one-time manual upgrade because those builds do not contain the new trust root. The Windows installer is unsigned; verify the published SHA-256. The update snapshot covers the three databases, not attachments or credentials."
+  },
+  "artifact": {
+    "fileName": "juno-0.5.2-rc.1-setup.exe",
+    "size": 156003866,
+    "sha256": "0f853a309df9e7e02115e3b3f873363bca16262e38aef3203038aba20bfd2401",
+    "url": "https://github.com/tanishkfr/juno-beta/releases/download/v0.5.2-rc.1/juno-0.5.2-rc.1-setup.exe"
+  },
+  "keyId": "e0b9593c82396e36ac26ed489993561c0ffb4977111dbc54c793e6116a247426",
+  "releasePageUrl": "https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.2-rc.1",
+  "signature": "EgLmzVi48hQYrduGXC0cWLNFXXLJelubmmtPqR4FSY9Crqo474vbpcXWcVPejeVxuHCBCNwJoTbTk0WaSG74BQ=="
+}
