@@ -1,9 +1,9 @@
-version: 0.5.2-rc.1
+version: 0.5.5-rc.2
 files:
-  - url: https://github.com/tanishkfr/juno-beta/releases/download/v0.5.2-rc.1/juno-0.5.2-rc.1-setup.exe
-    sha512: /iozJV60er8v7G1HUCxSI98IxTrtF4Yc+c2ConDV1tVQ1aLgZ7aoW5SinSSTqSgnYMo0bGtkICRamNayPusv1A==
-    size: 156003866
-    blockmapSize: 161986
-path: https://github.com/tanishkfr/juno-beta/releases/download/v0.5.2-rc.1/juno-0.5.2-rc.1-setup.exe
-sha512: /iozJV60er8v7G1HUCxSI98IxTrtF4Yc+c2ConDV1tVQ1aLgZ7aoW5SinSSTqSgnYMo0bGtkICRamNayPusv1A==
-releaseDate: 2026-11-20T07:09:50.190Z
+  - url: https://github.com/tanishkfr/juno-beta/releases/download/v0.5.5-rc.2/juno-0.5.5-rc.2-setup.exe
+    sha512: hM8mqJfvryKCwr2Z2neVfdRI23ZkMdauUaF5BRP+uTQlMfAb4UsK69tBwFzJauu2Bni0q+HW2MiH/5tc+jcaEQ==
+    size: 154282619
+    blockmapSize: 160248
+path: https://github.com/tanishkfr/juno-beta/releases/download/v0.5.5-rc.2/juno-0.5.5-rc.2-setup.exe
+sha512: hM8mqJfvryKCwr2Z2neVfdRI23ZkMdauUaF5BRP+uTQlMfAb4UsK69tBwFzJauu2Bni0q+HW2MiH/5tc+jcaEQ==
+releaseDate: 2026-12-24T19:30:49.247Z
