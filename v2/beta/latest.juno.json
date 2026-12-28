@@ -2,27 +2,55 @@
   "schema": 2,
   "product": "juno",
   "channel": "beta",
-  "version": "0.5.2-rc.1",
-  "publishedAt": "2026-11-20T09:47:27.007Z",
+  "version": "0.5.5-rc.2",
+  "publishedAt": "2026-12-28T17:42:45.889Z",
   "releaseNotes": {
-    "summary": "Juno v0.5.2-rc.1 beta: truthful provider readiness, Connections & tools in Settings, durable Code and Mission state, safer browser lifecycle, and signed schema-2 beta updates.",
-    "url": "https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.2-rc.1",
+    "summary": "Juno has a new look, keeps Code beside your chat and tells you what happened while you were away. Juno Cloud and usage analytics are gone, and connected apps and phone access away from home now need your own setup.",
     "highlights": [
-      "Provider readiness is verified by a real provider round-trip; local sign-in or cached catalogue is labelled separately.",
-      "Connected apps and MCP servers can be managed from Settings after setup.",
-      "Managed OMP starts on demand; durable Code sessions and Mission outcomes survive restart.",
-      "Quitting with the Browser panel open closes the owned browser daemon and Chrome.",
-      "Signed schema-2 beta updates with Ed25519 verification, SHA-256 checks and a pre-update database snapshot."
+      "A new look: each companion has its own city along the top of the chat, with one message box and a simpler sidebar. A companion you make can have a city too.",
+      "Code sits beside your chat. A chat and the Code work started from it read as one conversation, and the side panel shows changes and checks first.",
+      "A new Mission screen: your goal first, then what it may use, which approvals are still separate and what it costs.",
+      "While you were away: when you come back, a short note lists what needs you, what did not finish and what finished. Each line opens the real chat, Code work or Mission.",
+      "Edit a message you sent and send it again. The earlier version is kept."
     ],
-    "notes": "Existing v0.5.0/v0.5.1 users need a one-time manual upgrade because those builds do not contain the new trust root. The Windows installer is unsigned; verify the published SHA-256. The update snapshot covers the three databases, not attachments or credentials."
+    "improvements": [
+      "Connected apps such as Gmail and GitHub now need your own Composio key. The shared service they used before is gone. Add the key in Settings, Advanced, Keys & computer control.",
+      "Using Juno from your phone away from home now needs Tailscale. Pairing over home Wi-Fi works as before.",
+      "Juno Cloud is gone: no sign-in, no Move to Cloud and no lending this computer. If you had signed in, Juno no longer contacts that account, lending stays off and nothing you saved is deleted. My Cloud, if it is in your list under Servers, stays there, and Juno now starts on this computer instead of opening it.",
+      "Usage analytics is gone, including its switch in Settings.",
+      "Juno is now English only. If you had picked another language it opens in English, and your chats, settings and keys stay as they were.",
+      "Settings and the Computer screens are rebuilt to match the rest of Juno, with one set of text sizes and one button style.",
+      "Missions speak in plain, friendly words. Permission, cost and failure are still spelled out exactly.",
+      "The main search looks inside every chat and opens the message it found.",
+      "Save a chat as a Markdown file, and press Ctrl+/ for the keyboard shortcuts.",
+      "Juno opens faster."
+    ],
+    "fixes": [
+      "An everyday message no longer opens the Mission form over the reply. A real software request gets a small suggestion you can dismiss.",
+      "The sidebar button collapses the sidebar, and the buttons in the narrow-window sidebar can be clicked.",
+      "Code notices a newly installed Code worker without a restart.",
+      "A failed update check now shows when it ran.",
+      "A chat that did not finish says why and offers Try again.",
+      "An update that finished downloading before you closed Juno can now be installed.",
+      "Juno no longer offers to ask Council for a plan after a run has ended."
+    ],
+    "knownIssues": [
+      "If you quit Juno or restart the PC before applying changes Code made, they show as Interrupted next time and the Apply to project button is gone. Your project is not changed. Apply or discard the changes before you quit, or ask Code to make the change again.",
+      "The Windows installer is unsigned, so Windows may show Unknown Publisher or SmartScreen.",
+      "While you were away covers chats, Code work and Missions since you were last here. Routines have no page of their own.",
+      "You cannot drag or paste a file into the message box. Use the + button.",
+      "Updating from 0.5.2 inside the app: if you closed Juno after the update downloaded and Update & Restart says it could not continue, download the installer from the release page and run it. Your data stays.",
+      "AI providers need your own account, network access and quota."
+    ],
+    "compatibility": "Windows x64. Juno 0.5.2 upgrades in place. Keep the previous installer and a backup in case you need to roll back."
   },
   "artifact": {
-    "fileName": "juno-0.5.2-rc.1-setup.exe",
-    "size": 156003866,
-    "sha256": "0f853a309df9e7e02115e3b3f873363bca16262e38aef3203038aba20bfd2401",
-    "url": "https://github.com/tanishkfr/juno-beta/releases/download/v0.5.2-rc.1/juno-0.5.2-rc.1-setup.exe"
+    "fileName": "juno-0.5.5-rc.2-setup.exe",
+    "size": 154282619,
+    "sha256": "bdf02def1ceb19dda623a14746524619fa777c456c6ac9d93fa2b585d53f835d",
+    "url": "https://github.com/tanishkfr/juno-beta/releases/download/v0.5.5-rc.2/juno-0.5.5-rc.2-setup.exe"
   },
   "keyId": "e0b9593c82396e36ac26ed489993561c0ffb4977111dbc54c793e6116a247426",
-  "releasePageUrl": "https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.2-rc.1",
-  "signature": "EgLmzVi48hQYrduGXC0cWLNFXXLJelubmmtPqR4FSY9Crqo474vbpcXWcVPejeVxuHCBCNwJoTbTk0WaSG74BQ=="
+  "releasePageUrl": "https://github.com/tanishkfr/juno-beta/releases/tag/v0.5.5-rc.2",
+  "signature": "kQ8vhMX/tEab14280BvgUMMS8SEzj/sHlLZWvIJPsuNIYDdhRPcqeYNv74ubh1634bBJn+O5F6qP9tFjhSQ/DA=="
 }
